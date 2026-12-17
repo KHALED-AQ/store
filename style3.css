@@ -1,0 +1,198 @@
+body{
+    margin: 0;
+}
+
+.logo{
+    display: inline-block;
+    margin-left: 80px;
+    margin-top: 20px;
+    font-size: 40px;
+}
+
+nav ul li{
+    display: inline-block;
+    margin-left: 20px;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    margin: 20px;
+    font-size: 30px;
+    
+}
+
+.nav-dev{
+    float: right;
+    margin-right: 80px;
+    display: inline-block;
+    margin-top: 20px;
+    
+}
+
+.container{
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.content-hero{
+    margin-left: 90px;
+    
+}
+.h1{
+    font-size: 60px;
+    margin-left: 50px;
+}
+
+.p{
+    font-size: 30px;
+    margin-right: 50px;
+    width: 65%;
+}
+
+
+.hero-form{
+    margin-left: 122px;
+    
+}
+
+.button{
+    height: 40px;
+    width: 133px;
+    background-color: blue;
+    color: white;
+    margin-left: 17px;
+}
+.text{
+    height: 34px;
+    width: 210px;
+    margin-left: 10px;
+}
+
+.container{
+    margin-left: 5%;
+    margin-right: 5%;
+    overflow: hidden;
+}
+
+
+.col2-img{
+    width: 50%;
+    float: left;
+    margin-top: 100px;
+    
+    
+}
+
+
+.col1{
+    width: 50%;
+    float: left;
+    margin-top: 150px;
+    
+    
+    
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    margin-top: 95px;
+    width: 100%;
+    height: 430px;
+    
+    
+}
+ 
+.card{
+    width: 305px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+.card-img{
+    margin-top: 30px;
+}
+
+.h1{
+    font-size: 30px;
+}
+
+.p{
+    font-size: 30px;
+}
+
+
+.container{
+    margin-left: 5%;
+    margin-right: 5%;
+    overflow: hidden;
+
+}
+
+.col11{
+    width: 50%;
+    float: left;
+    justify-content: center;
+    display: flex;
+    margin-top: 10%;
+    
+    
+}
+
+.col22{
+    width: 50%;
+    float: left;
+    text-align: right;
+    margin-top: 10%;
+    
+
+}
+
+.word-content{
+    width: 500px;
+    height: 300px;
+    margin-left: 70px;
+    margin-bottom: 40px;
+}
+
+.h1{
+    font-size: 70px;
+    font-weight: bolder;
+}
+
+.p{
+   font-size: 25px;
+   line-height: 30px;
+}
+
+.cards1{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 18px;
+    margin-bottom: 200px;
+}
+
+.card1{
+    display: flex;
+    flex-direction: column;
+    justify-content: centers;
+    text-align: center;
+    width: 372px;
+    height: 300px;
+    margin-top: 50px;
+    box-shadow: 0px 0px 10px;
+    border-radius: 40px;
+}
+
+.card-price{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+    

@@ -1,0 +1,22 @@
+body{
+    margin: 0%;
+    background-color: red;
+}
+p{
+    color: blue;
+}   
+.s1{
+    font-size: 50px;
+    color: green;
+}
+.s2{
+    font-size: 40px;
+    color: yellow;
+}
+#s3{
+    font-size: 30px;
+    color: fuchsia;
+}
+*{
+    font-family: arial;
+}

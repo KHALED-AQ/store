@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>product hover project</title>
+        <style>
+            body{
+                font-family: arial;
+                text-align: center;
+                background-color: lightgray;
+            }
+            h1{
+                color: darkblue;
+            }
+            .product{
+                width: 250px;
+                margin: 30px auto;
+                padding: 20px;
+                background-color: white;
+                border-radius: 10px;
+                transition: 0.3s;
+            }
+            .product img{
+                width: 200px;
+                height: 200px;
+            }
+
+            .product button{
+                padding: 10px 20px;
+                background-color: blue;
+                color: white;
+                border: none;
+                border-radius: 5px;
+            }
+
+            /*applied when mouse is over*/
+            .hover {
+                background-color: lightblue;
+                transform: scale(1.08);
+                box-shadow: 0 10px 20px grey;
+            }
+            .hover h2 {
+                color: darkred;
+            }
+
+        </style>
+        <script>
+            function mouseOver(element){
+                element.classList.add("hover");
+            }
+            function mouseOut(elemen){
+                elemen.classList.remove("hover");
+            }
+            function abc() {
+                document.getElementById("demo").style.color="red";
+            }
+            function abc1() {
+                document.getElementById("demo").style.color="black";
+            }
+
+        </script>
+    </head>
+    <body>
+        <h1 id="demo" onmouseover="abc()" onmouseout="abc1()">my product store</h1>
+        <div class="product"
+            onmouseover="mouseOver(this)"
+            onmouseout="mouseOut(this)">
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+            alt="smartphone">
+            <h2>smartphone</h2>
+            <p>price:$15,999</p>
+            <button>buy now</button>
+
+        </div>
+    </body>
+        
+            
+</html>
